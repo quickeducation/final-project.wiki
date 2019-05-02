@@ -17,11 +17,11 @@ This component holds all of the data that is input to the website, including inf
     * Title (String)
 3. Questions
     * ID (Unique int)
-    * ProblemSetID
+    * ProblemSetID (int)
     * Text (String)
 4. Answers
     * ID (Unique int)
-    * ProblemSetID
+    * ProblemSetID (int)
     * Text (String)
 5. QuestionToAnswer
     * QuestionID (int)
