@@ -90,7 +90,7 @@ The navigation component retrieves information about whether or not the user is 
     * Output: Displays the navigation bar based upon whether or not the user is signed in or not (JSX).
 
 ### Connections:
-1. Whatever component gathers authentication data
+1. Authentication component
     * Communication: Event handler that determines if the user is logged in when they access any page that contains the navigation bar component. 
     * Input: None
     * Output: Returns a boolean indicating if the user is authenticated within the database 
