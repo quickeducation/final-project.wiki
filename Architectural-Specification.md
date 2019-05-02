@@ -149,3 +149,21 @@ The problem set creation component displays a list of questions paired with inpu
  
 
 
+## Authentication Component:
+This component holds process the authentication for the username and password when logging in or signing up to the website. This authentication and encryption is done using the built-in features of Google Firebase. This component checks for validity of username and password entered when logging in, as well as prevents malicious inputs and restricts input types to those specified in our design spec.
+
+### Data:
+1. Input Fields
+    * The UTF-8 text in the username and password input fields
+
+### Functionality:
+1. Process input
+    * Sends input field content into Firebase authentication
+    * Receive confirmation of authentication success or failure
+    * Reports success or failure to user, follows site protocol to redirect or ask for further input
+
+### Connections:
+1. Database Component
+    * Database checks if username and password exist
+    * Database will encrypt and cleanse through Firebase authentication
+
