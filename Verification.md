@@ -12,7 +12,7 @@
 * All error popups must display text indicating the relevant error that occurred.
     * Analyse the code to ensure that all error messages contain appropriate text.
 
-## Home Page Requirements (Ajay):
+## Home Page Requirements:
 * The home page must contain an empty input field that accepts UTF-8 characters to navigate to the do the problem set page if the user is logged in.
     * Analyse the home page component to ensure that there is an input field component that is initially empty and accepts UTF-8 characters.
 * Users must be able to successfully access a problem set after generating a link for the problem set and inputting it into the input field if the user is logged in.
@@ -22,7 +22,7 @@
 * The user must not be able to access a problem set from a given link unless they are logged in. After pressing the enter key and a valid problem set link is input into the text field, if the user is not logged in, they are redirected to the login page.
     * Manually test by inputting a generated link and pressing enter while not logged into an account to ensure that it redirects to the login page. If the user is redirected to the login page, the test has passed. 
 
-## Navigation Bar Requirements (Ajay):
+## Navigation Bar Requirements:
 * Users must be able to access global leaderboards based on problem set completions through the leaderboards button on the navigation bar, even if they are not logged in.
     * Manually test by clicking on the leaderboards button on the navigation bar while not logged into an account to ensure that it redirects to the global leaderboards page. If the user is redirected to the global leaderboards page, the test has passed. 
 * If the user is not currently signed in to an account via the browser session, the navigation bar must not display the My Account button or the Log Out button.
@@ -62,7 +62,7 @@
 * The website must redirect the user to their my account page if their login credentials are verified successfully after clicking on the “login” button. 
     * Manually test logging in with an account that already exists. If no error popup is displayed and the user can successfully login, the test has passed. 
 
-## Global Rankings Page: Brian 
+## Global Rankings Page:
 * The scores displayed on the page must be accurate before the webpage has finished loading within 2 seconds
     * Use Google Chrome’s Performance Inspection test to test loading speed. A loading speed of under 2 seconds passes the test.
 * The usernames displayed on the page must correctly correlate to the amount of points displayed adjacent to it.
@@ -76,7 +76,7 @@
 * If two or more people have the same amount of points accrued at the time of the screen loading, then the person(s) who accrued the points first will be listed before the other(s).
     * Analyze code and use Google Chrome's inspection tool to check which persons accruement of points came in first. 
 
-## My Account Page: Brian
+## My Account Page:
 * The information displayed on the my account page must display information (Username, E-mail, and total Points accrued) relating to the currently logged in account via the browser session
     * Manually login and check that the information displayed matches the data in Firebase. If the user account information displayed matches the user data stored in the database, the test has passed. 
 * The points accrues displayed on the page must be accurate to the database within 2 second of the loading of the page.
@@ -87,7 +87,7 @@
     * If the user clicks on the button to confirm the deletion the user must be removed from being logged in via the browser session and redirected to the landing page.
     * All the information within the database that is related to that account including Username, Account ID, Password, E-mail, and Points Accrued must be deleted from the database. If the account information does not exist in the database anymore, the test has passed. 
 
-## Create Problem Set Page: Daniel
+## Create Problem Set Page:
 * The problem set webpage must allow and require users to create a title that is less than 60 UTF-8 characters by typing UTF-8 input into the empty create title text input field.
     * Proof that proves that a problem set cannot be created with a title greater than 60 UTF-8 characters. When the create problem set component receives input from the title text input field, the length of the string must not exceed 60 or else an error message is displayed indicating invalid input. When the component receives input from the title text input field and the length of the string is less than 60 UTF-8 characters long, no errors must be displayed and the user can save the desired problem set title in the database. 
 * The problem set webpage must prevent users from creating a problem set without any UTF-8 characters in the title input field by displaying an error popup within the same browser window
@@ -108,7 +108,7 @@
     * Proof that proves that when the submit problem set event is triggered in the create problem set component, the component redirects and renders the created problem set component, indicating that the problem set is successfully created and saved. 
 
 
-## Created Problem Set Page: Daniel
+## Created Problem Set Page:
 * The created problem set page must display a uniquely generated problem set link in UTF-8 for the user to copy and share to others. 
     * Run an automated test that takes the generated problem set link in UTF-8 and checks if the same problem set link exists in the database. If the newly generated link doesn’t exist in the database, the test has passed. Otherwise, the test has failed. 
 * The created problem set page must display a button labeled as “Test Yourself” and redirects the user to the do the problem set page corresponding to the problem set if the user clicks on it.
@@ -116,7 +116,7 @@
 * The created problem set page must display a button labeled as “Create Another Problem Set” and redirects the user to the do the create problem set page the user clicks on it.
     * Manually test by navigating to the created problem set page and checking if the user can visibly see and click on a button “Create Another Problem Set” and is subsequently redirected to another create problem set page. If the user can view and click on a “Create Problem Set” button and is redirected to the create problem set page, the test has passed. Otherwise, the test has failed. 
 
-## Do the Problem Set Page: Daniel
+## Do the Problem Set Page:
 * The do the problem set page must display the questions and their corresponding empty input answer input fields on the page when accessing a problem set from a URL link in a browser window. 
     * Manual test by inputting a valid URL link that corresponds with an existing problem set in the database and checking if the user is redirected to the do problem set page that corresponds to the given problem set. If the user is redirected to the do problem set page corresponding to the provided URL link, the test has passed. Otherwise, the test has failed. 
 * The do the problem set page must allow and require users to input answers that are less than 60 UTF-8 characters in their corresponding input fields. The user is unable to add UTF-8 characters to the answer input fields if the input field already contains 60 characters. 
