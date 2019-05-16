@@ -179,4 +179,6 @@ Analysis/Tests performed by Matt
 
 
 
+
+
 For the code analysis and proof steps, we will test our verifications on each commit. This will ensure that our code is logically consistent and correct before it deploys. For our functional and manual tests, we will test our verifications on each deployment (5/23, 5/27, 5/30, and 6/6). This will ensure that our code works in the way that it is supposed to when it is published, even if we have already verified some of our code through code analysis. Code analysis and proofs will be tested by the developer that has pushed the commit as well as one other developer that is available to conduct the analysis. 
