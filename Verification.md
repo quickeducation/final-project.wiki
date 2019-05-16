@@ -34,7 +34,7 @@
 * If the user is signed in to an account via the browser session the navigation bar must display the My Account button and the Log Out button in the top right corner of the page.
     * Manually test by signing into an account and checking that the navigation bar displays the My Account button and the Log Out button. If the My Account button is displayed, the test has passed. 
 
-## Create Account Page Zach:
+## Create Account Page:
 * Users must be able to create an account with a username and password that are less than 30 UTF-8 characters each. The user is unable to continue adding UTF-8 characters to either username or password input field above the 30 character limit. 
     * Manually test creating an account with a long username and password. If the user can successfully create an account with a username and password that are less than 30 UTF-8 characters each and is redirected to the login page, the test has passed. 
 * The website must prevent users from creating an account without any characters in the username or password fields by displaying an error popup at the top of the page within the same window when the user clicks on the “create account” button.
@@ -48,7 +48,7 @@
 * The website must redirect the user to the login page once they have successfully created an account on the ‘Create Account’ page after clicking on the “create account” button.
     * Manually test creating an account and being redirected. If the user is redirected to the login page after successfully creating an account, the test has passed. 
 
-## Login Page Zach:
+## Login Page:
 * Users must be able to login with the username and password that they registered with in the ‘Create Account’ page.
     * Manually test logging in with a username and password that exist in our database. If the user can successfully login with an existing username and password with no error popups shown or thrown, the test has passed. 
 * The login page must display empty username, password input fields that accept UTF-8 characters, and a login button that redirects the user to the corresponding my account page if successfully authenticated.
